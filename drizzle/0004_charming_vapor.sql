@@ -1,0 +1,1 @@
+ALTER TABLE "users" ADD COLUMN "plaid_item_id" text;
